@@ -1,0 +1,2 @@
+# Old tutorial URLs now open in the protected reader.
+/tutorials/*  /?read=:splat  301

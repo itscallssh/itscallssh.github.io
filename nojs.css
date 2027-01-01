@@ -1,0 +1,20 @@
+/* Shown only when JavaScript is off (index.html <noscript>): a plain,
+   readable page with the same name, bio, links and project list. */
+#root { display: none; }
+body { overflow: auto; background: #11111b; color: #cdd6f4; font: 16px/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.nojs { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+.nojs h1 { margin: 0; font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1; letter-spacing: -0.03em; }
+.nojs h2 { margin: 2.5rem 0 0.75rem; font-size: 1.25rem; }
+.nojs-role { margin: 0.75rem 0 1.5rem; color: #bac2de; font-size: 1.15rem; }
+.nojs p { color: #bac2de; }
+.nojs a { color: #89b4fa; }
+.nojs ul { padding-left: 1.1rem; }
+.nojs li { margin: 0.4rem 0; color: #a6adc8; }
+.nojs-note { margin-top: 3rem; color: #9399b2; font-size: 0.9rem; }
+@media (prefers-color-scheme: light) {
+  body { background: #eff1f5; color: #4c4f69; }
+  .nojs p, .nojs-role { color: #5b5e76; }
+  .nojs li { color: #5c5f77; }
+  .nojs a { color: #1660f5; }
+  .nojs-note { color: #6c6f85; }
+}
